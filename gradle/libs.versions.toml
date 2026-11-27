@@ -5,7 +5,7 @@ gdxVersion = "1.14.2"
 ktxVersion = "1.14.2-rc2"
 gdxAiVersion = "1.8.2"
 fleksVersion = "2.15"
-gdxTeaVmVersion = "1.6.2"
+gdxTeaVmVersion = "15de980-SNAPSHOT"
 construoVersion = "2.2.1"
 freeTypistVersion = "2.4.2.0"
 

@@ -10,7 +10,6 @@ dependencies {
 
 gdxTeaVM {
     assets(rootProject.file("assets"))
-    reflection("com.badlogic.gdx.graphics.g2d.freetype.FreeTypeFontGenerator")
 
     webDefaults {
         mainClass.set("io.github.quillraven.foxventure.TeaVMLauncherKt")
