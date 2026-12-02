@@ -2,6 +2,9 @@ dependencyResolutionManagement {
     @Suppress("UnstableApiUsage")
     repositories {
         mavenCentral()
+        maven("https://teavm.org/maven/repository/") {
+            content { includeGroupAndSubgroups("org.teavm") }
+        }
         // LibGDX + Fleks Snapshots
         maven { url = uri("https://central.sonatype.com/repository/maven-snapshots/") }
         // LibKTX Snapshots
@@ -15,6 +18,9 @@ pluginManagement {
     repositories {
         gradlePluginPortal()
         mavenCentral()
+        maven("https://teavm.org/maven/repository/") {
+            content { includeGroupAndSubgroups("org.teavm") }
+        }
         maven("https://central.sonatype.com/repository/maven-snapshots/")
     }
 }
